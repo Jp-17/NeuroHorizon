@@ -1,0 +1,38 @@
+# Allen Visual Coding Neuropixels - 32 sessions (Movie-Only)
+- selection:
+  - brainset: allen_visual_coding_neuropixels_movie_only
+    sessions:
+      - allen_715093703
+      - allen_719161530
+      - allen_721123822
+      - allen_732592105
+      - allen_737581020
+      - allen_739448407
+      - allen_742951821
+      - allen_743475441
+      - allen_744228101
+      - allen_746083955
+      - allen_750332458
+      - allen_750749662
+      - allen_751348571
+      - allen_754312389
+      - allen_754829445
+      - allen_755434585
+      - allen_756029989
+      - allen_757216464
+      - allen_757970808
+      - allen_758798717
+      - allen_759883607
+      - allen_760345702
+      - allen_760693773
+      - allen_761418226
+      - allen_762120172
+      - allen_762602078
+      - allen_763673393
+      - allen_773418906
+      - allen_791319847
+      - allen_797828357
+      - allen_798911424
+      - allen_799864342
+    config:
+      multitask_readout: []

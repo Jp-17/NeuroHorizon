@@ -1,0 +1,14 @@
+defaults:
+- defaults
+- model: nh_500ms
+- dataset: odoherty_sabes_47sessions
+- _self_
+run_name: ods_500ms
+batch_size: 16
+accumulate_grad_batches: 4
+train_transforms:
+- _target_: torch_brain.transforms.UnitDropout
+  max_units: 200
+  min_units: 30
+  mode_units: 80
+  peak: 4

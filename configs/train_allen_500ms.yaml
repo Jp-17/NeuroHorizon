@@ -1,0 +1,14 @@
+defaults:
+- defaults
+- model: nh_500ms
+- dataset: allen_movie_only_32sessions
+- _self_
+run_name: allen_500ms
+batch_size: 32
+accumulate_grad_batches: 2
+train_transforms:
+- _target_: torch_brain.transforms.UnitDropout
+  max_units: 200
+  min_units: 30
+  mode_units: 80
+  peak: 4

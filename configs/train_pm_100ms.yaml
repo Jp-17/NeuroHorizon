@@ -1,0 +1,14 @@
+defaults:
+- defaults
+- model: nh_100ms
+- dataset: perich_miller_10sessions
+- _self_
+run_name: pm_100ms
+batch_size: 64
+accumulate_grad_batches: 1
+train_transforms:
+- _target_: torch_brain.transforms.UnitDropout
+  max_units: 200
+  min_units: 30
+  mode_units: 80
+  peak: 4

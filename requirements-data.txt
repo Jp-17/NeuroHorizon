@@ -1,0 +1,5 @@
+# Additional dependencies for the PM and ODS preprocessing pipelines.
+brainsets @ git+https://github.com/neuro-galaxy/brainsets@073ac8ac5d9499decce2579ff9fa992eae82ba17
+dandi==0.74.0
+scikit-learn==1.5.1
+zenodo_get==2.0.0
